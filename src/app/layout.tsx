@@ -90,6 +90,9 @@ export const metadata: Metadata = {
   },
   verification: {
     google: "-qh8731Gx6TDJ6SAtaWmtIu5dehQs0zyUEoFjASAQQg",
+    other: {
+      "facebook-domain-verification": "6ni4l0gwvas12g24bw815sak32ie3s",
+    },
   },
   manifest: "/site.webmanifest",
   icons: {
